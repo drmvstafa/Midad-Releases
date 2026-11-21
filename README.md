@@ -9,7 +9,7 @@
 
 [![Official Website](https://img.shields.io/badge/الموقع_الرسمي-Midad_Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://drmvstafa.github.io/Midad-Releases/)
 [![Telegram Channel](https://img.shields.io/badge/قناة_التحديثات-Telegram-0284c7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/midad_app/)
-[![Download Latest APK](https://img.shields.io/badge/تحميل_أحدث_إصدار-Midad_v1.2_APK-047857?style=for-the-badge&logo=android&logoColor=white)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
+[![Download Latest APK](https://img.shields.io/badge/تحميل_أحدث_إصدار-Midad_v1.3_APK-047857?style=for-the-badge&logo=android&logoColor=white)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B-3b82f6?style=for-the-badge)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 [![Language](https://img.shields.io/badge/العربية_%26_English-RTL%20Native-d97706?style=for-the-badge)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 
