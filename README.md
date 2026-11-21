@@ -9,7 +9,7 @@
 
 [![Official Website](https://img.shields.io/badge/الموقع_الرسمي-Midad_Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://drmvstafa.github.io/Midad-Releases/)
 [![Telegram Channel](https://img.shields.io/badge/قناة_التحديثات-Telegram-0284c7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/midad_app/)
-[![Download Latest APK](https://img.shields.io/badge/تحميل_أحدث_إصدار-Midad_v1.1_APK-047857?style=for-the-badge&logo=android&logoColor=white)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
+[![Download Latest APK](https://img.shields.io/badge/تحميل_أحدث_إصدار-Midad_v1.2_APK-047857?style=for-the-badge&logo=android&logoColor=white)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B-3b82f6?style=for-the-badge)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 [![Language](https://img.shields.io/badge/العربية_%26_English-RTL%20Native-d97706?style=for-the-badge)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 
@@ -26,9 +26,9 @@
 ## أبرز المميزات
 
 ### 📚 بحث موحّد وتحميل مباشر من المكتبات الكبرى
-* بحث فوري في أهم المكتبات العربية والعالمية (مكتبة نور، قهوة 8 غرب، فولة بوك، مؤسسة هنداوي، الأرشيف العالمي Archive.org، المكتبة الوقفية، قنوات الكتب، LibGen، Gutenberg، OpenLibrary، DOAB، OAPEN وغيرها).
+* بحث فوري في أهم المكتبات العربية والعالمية (مكتبة نور، قهوة 8 غرب، فولة بوك، مؤسسة هنداوي، الأرشيف العالمي Archive.org، المكتبة الوقفية، قنوات الكتب، LibGen، Gutenberg، OpenLibrary، DOAB، OAPEN) ومكتبات الكوميكس العربية والعالمية (**YSK Comics**، **GetComics**، **Archive Comics**، **LibGen Comics**).
 * تجميع كل النسخ والروابط المتاحة للكتاب وترتيبها بوضوح مع خيار التحميل المباشر بنقرة واحدة إلى جهازك.
-* دعم كامل لملفات `PDF` و`EPUB` و`AZW3` وفتح كتب جهازك المحلية تلقائياً في مكان واحد.
+* دعم كامل لملفات `PDF` و`EPUB` و`AZW3` و`CBZ` للكوميكس، وفتح كتب جهازك المحلية تلقائياً في مكان واحد.
 
 ### 📖 قارئ داخلي متقدم ومريح للعين
 * يفتح افتراضياً على **وضع الورق الدافئ (Sepia)** لتقليل إجهاد العين أثناء القراءة الطويلة، مع دعم الوضع **الداكن** و**النهاري** و**المريح**.
