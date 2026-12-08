@@ -1,7 +1,7 @@
 {
   "name": "مداد | Midad - تطبيق القراءة والكتب المسموعة",
   "short_name": "مداد | Midad",
-  "description": "الموقع الرسمي لتحميل تطبيق مداد Midad للأندرويد: مكتبة شاملة للقراءة، بحث في عشرات المكتبات، قارئ PDF وEPUB، وكتب مسموعة.",
+  "description": "الموقع الرسمي لتحميل تطبيق مداد Midad v3.7 للأندرويد: مكتبة شاملة بـ 30 تصنيفاً وتحميل متوازي سريع عبر 32 قناة تيليجرام ومكتبة نور وكتبي، قارئ PDF وEPUB بـ 5 مظاهر، وكتب مسموعة أوفلاين بدون إعلانات.",
   "start_url": "./",
   "display": "standalone",
   "dir": "rtl",
@@ -10,7 +10,7 @@
   "background_color": "#f5efe1",
   "icons": [
     {
-      "src": "assets/icon.png",
+      "src": "assets/icon.png?v=37",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

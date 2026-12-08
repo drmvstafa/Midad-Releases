@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://drmvstafa.github.io/Midad-Releases/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,6 +17,10 @@
     <image:image>
       <image:loc>https://drmvstafa.github.io/Midad-Releases/assets/book_detail.png</image:loc>
       <image:title>صفحة تفاصيل الكتاب وروابط التحميل المباشر في مكتبة مداد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://drmvstafa.github.io/Midad-Releases/assets/reader.png</image:loc>
+      <image:title>القارئ الداخلي المريح للعين في تطبيق مداد</image:title>
     </image:image>
     <image:image>
       <image:loc>https://drmvstafa.github.io/Midad-Releases/assets/audiobooks.png</image:loc>

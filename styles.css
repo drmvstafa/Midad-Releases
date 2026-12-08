@@ -226,8 +226,8 @@ a,
   height: 2.375rem;
   border-radius: 0.625rem;
   border: 1px solid var(--border-default);
-  background: #ffffff;
-  object-fit: contain;
+  background: #000000;
+  object-fit: cover;
 }
 
 .brand-sub {
@@ -377,6 +377,26 @@ a,
   transform: translateY(-1px);
 }
 
+.btn-github {
+  background-color: #18181b;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.btn-github:hover {
+  background-color: #27272a;
+  transform: translateY(-1px);
+}
+
+[data-theme="dark"] .btn-github {
+  background-color: #f4f4f5;
+  color: #111827;
+}
+
+[data-theme="dark"] .btn-github:hover {
+  background-color: #e4e4e7;
+}
+
 .header-dl-btn {
   display: none;
 }
@@ -426,9 +446,10 @@ a,
   width: 4.25rem;
   height: 4.25rem;
   border-radius: 1.05rem;
-  background: #ffffff;
+  background: #000000;
   border: 1px solid var(--border-strong);
-  padding: 0.25rem;
+  padding: 0;
+  object-fit: cover;
   box-shadow: var(--shadow-card);
   flex-shrink: 0;
   transition: transform 0.25s ease;
@@ -529,6 +550,9 @@ a,
 }
 
 .highlight-chip-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   color: var(--brand-primary);
   border-color: var(--brand-primary);
   text-decoration: none;
