@@ -52,7 +52,7 @@
 
 | الواجهة الرئيسية | صفحة الكتاب | القارئ الداخلي | الكتب المسموعة | فصول المسموعة |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="assets/home.png?v=37" alt="الرئيسية" width="160" /> | <img src="assets/book_detail.png?v=37" alt="تفاصيل الكتاب" width="160" /> | <img src="assets/reader.png?v=37" alt="القارئ الداخلي" width="160" /> | <img src="assets/audiobooks.png?v=37" alt="الكتب المسموعة" width="160" /> | <img src="assets/audiobook_chapters.png?v=37" alt="فصول المسموعة" width="160" /> |
+| <img src="assets/home.png?v=38" alt="الرئيسية" width="160" /> | <img src="assets/book_detail.png?v=37" alt="تفاصيل الكتاب" width="160" /> | <img src="assets/reader.png?v=37" alt="القارئ الداخلي" width="160" /> | <img src="assets/audiobooks.png?v=37" alt="الكتب المسموعة" width="160" /> | <img src="assets/audiobook_chapters.png?v=37" alt="فصول المسموعة" width="160" /> |
 
 </div>
 

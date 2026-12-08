@@ -7,7 +7,7 @@
 
   var SCREENSHOTS = [
     {
-      src: "assets/home.png?v=37",
+      src: "assets/home.png?v=38",
       title: "الواجهة الرئيسية والمختارات الذكية",
       alt: "الواجهة الرئيسية في تطبيق مداد Midad v3.7 لعرض المكتبة الشاملة ومختارات القراءة"
     },
