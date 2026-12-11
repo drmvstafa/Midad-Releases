@@ -10,7 +10,7 @@
 [![Official Website](https://img.shields.io/badge/الموقع_الرسمي-Midad_Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://drmvstafa.github.io/Midad-Releases/)
 [![Telegram Channel](https://img.shields.io/badge/قناة_التحديثات-Telegram-0284c7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/midad_app/)
 [![GitHub Repo](https://img.shields.io/badge/مستودع_التطبيق-GitHub-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drmvstafa/Midad-Releases)
-[![Download Latest APK](https://img.shields.io/badge/تحميل_أحدث_إصدار-Midad_v3.8_APK-047857?style=for-the-badge&logo=android&logoColor=white)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
+[![Download Latest APK](https://img.shields.io/badge/تحميل_أحدث_إصدار-Midad_v4.0_APK-047857?style=for-the-badge&logo=android&logoColor=white)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B-3b82f6?style=for-the-badge)](https://github.com/drmvstafa/Midad-Releases/releases/latest)
 
 </div>
@@ -19,11 +19,11 @@
 
 ## عن تطبيق مداد (About Midad)
 
-**مداد (Midad v3.8)** هو تطبيق أندرويد متكامل ومجاني بدون إعلانات لعشّاق القراءة والكتب المسموعة، يجمع بين **البحث المباشر والتحميل المتوازي السريع (`4x`)** عبر عشرات المكتبات العربية والعالمية و**`32` قناة تيليجرام عامة** في **`30` تصنيفاً معرفياً**، مع **قارئ داخلي متقدم لملفات PDF وEPUB وAZW3 وCBZ** بـ **5 مظاهر مريحة للعين**، و**مشغّل كتب صوتية أوفلاين**.
+**مداد (Midad v4.0)** هو تطبيق أندرويد متكامل ومجاني بدون إعلانات لعشّاق القراءة والكتب المسموعة، يجمع بين **البحث المباشر والتحميل المتوازي السريع (`4x`)** عبر عشرات المكتبات العربية والعالمية و**`32` قناة تيليجرام عامة** في **`30` تصنيفاً معرفياً**، مع **قارئ داخلي متقدم لملفات PDF وEPUB وAZW3 وCBZ** بـ **5 مظاهر مريحة للعين**، و**مشغّل كتب صوتية أوفلاين**.
 
 ---
 
-## أبرز المميزات (v3.8)
+## أبرز المميزات (v4.0)
 
 ### ⚡ بحث موحّد وتحميل متوازي سريع (4 اتصالات)
 * بحث فوري في أهم المكتبات العربية والعالمية (**مكتبة نور** مع تسجيل الدخول والتحقق الفوري، **كتبي Kotobati**، **قهوة 8 غرب**، **فولة بوك**، **مؤسسة هنداوي**، **المكتبة الوقفية**، **`32` قناة تيليجرام عامة**، **Archive.org**، **LibGen**، **Gutenberg**، **OpenLibrary**، **DOAB**، **OAPEN**) ومكتبات الكوميكس والويبتون (**ComicsGate**، **Arab Comics**، **YSK Comics**، **Comicverse**، **AZComics**، **WEBTOON**، **GlobalComix**، **Tapas**، **GetComics**).
@@ -46,7 +46,7 @@
 
 ---
 
-## لقطات من داخل التطبيق (v3.8)
+## لقطات من داخل التطبيق (v4.0)
 
 <div align="center">
 
@@ -61,7 +61,7 @@
 ## طريقة التحميل والتثبيت
 
 1. حمّل أحدث إصدار مباشرة من صفحة الإصدارات الرسمية:  
-   👉 **[تحميل Midad.apk (v3.8)](https://github.com/drmvstafa/Midad-Releases/releases/latest)**
+   👉 **[تحميل Midad.apk (v4.0)](https://github.com/drmvstafa/Midad-Releases/releases/latest)**
 2. افتح ملف `Midad.apk` على هاتفك أو التابلت.
 3. إذا طُلب منك، اسمح بالتثبيت من هذا المصدر (*Install unknown apps*) ثم اضغط **تثبيت (Install)**.
 4. يتطلب نظام **Android 7.0 (API 24)** أو أحدث.
