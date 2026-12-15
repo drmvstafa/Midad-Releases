@@ -357,6 +357,25 @@ a,
   transform: translateY(-1px);
 }
 
+.hero-cta-row .btn-primary {
+  box-shadow: 0 8px 22px rgba(6, 95, 70, 0.24);
+}
+
+[data-theme="dark"] .hero-cta-row .btn-primary {
+  box-shadow: 0 8px 22px rgba(16, 185, 129, 0.22);
+}
+
+.btn-web {
+  background-color: var(--bg-surface);
+  color: var(--brand-primary);
+  border: 1.5px solid var(--brand-primary);
+}
+
+.btn-web:hover {
+  background-color: var(--brand-soft);
+  transform: translateY(-1px);
+}
+
 .btn-secondary {
   background-color: var(--bg-surface);
   color: var(--text-primary);
@@ -540,6 +559,9 @@ a,
 }
 
 .highlight-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   background: var(--bg-surface);
   border: 1px solid var(--border-default);
   color: var(--text-secondary);
@@ -547,6 +569,10 @@ a,
   font-weight: 700;
   padding: 0.3rem 0.7rem;
   border-radius: 9999px;
+}
+
+.highlight-chip svg {
+  flex-shrink: 0;
 }
 
 .highlight-chip-link {
@@ -602,7 +628,7 @@ a,
 
 .phone-screen-img {
   width: 100%;
-  aspect-ratio: 9 / 19.5;
+  aspect-ratio: 460 / 984;
   object-fit: cover;
   object-position: top;
   background: var(--bg-subtle);
@@ -724,24 +750,6 @@ a,
   font-size: 1rem;
 }
 
-/* Supported Libraries Strip */
-.sources-wrap {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1.25rem;
-}
-
-.source-pill {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-default);
-  color: var(--text-primary);
-  font-size: 0.875rem;
-  font-weight: 700;
-  padding: 0.35rem 0.8rem;
-  border-radius: 0.625rem;
-}
-
 /* Compact Punchy Features Grid (2x2 on mobile, 4-up on desktop) */
 .features-grid {
   display: grid;
@@ -788,17 +796,33 @@ a,
 }
 
 .feature-icon {
-  width: 2.15rem;
-  height: 2.15rem;
-  border-radius: 0.6rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 0.78rem;
   background: var(--brand-soft);
+  border: 1px solid rgba(6, 95, 70, 0.16);
   color: var(--brand-primary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.15rem;
-  font-weight: 800;
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.65rem;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+[data-theme="dark"] .feature-icon {
+  border-color: rgba(16, 185, 129, 0.26);
+}
+
+.feature-icon svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  display: block;
+}
+
+.feature-card:hover .feature-icon {
+  background: var(--brand-primary);
+  color: var(--brand-contrast);
+  transform: scale(1.04);
 }
 
 .feature-title {
@@ -949,7 +973,9 @@ a,
 
 .gallery-thumb-btn img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 460 / 984;
+  object-fit: cover;
+  object-position: top;
   display: block;
 }
 
@@ -1054,6 +1080,63 @@ a,
   margin: 0;
   font-size: 0.875rem;
   color: var(--text-secondary);
+}
+
+/* Midad Web Spotlight Banner (Secondary to Android APK) */
+.web-spotlight-card {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.15rem;
+  background: var(--bg-page);
+  border: 1px solid var(--border-strong);
+  border-inline-start: 4px solid var(--brand-primary);
+  border-radius: 1rem;
+  padding: 1.15rem 1.35rem;
+  box-shadow: var(--shadow-card);
+}
+
+.web-spotlight-meta {
+  flex: 1 1 20rem;
+}
+
+.web-spotlight-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.web-spotlight-desc {
+  margin: 0 0 0.7rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.web-platform-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.web-platform-tag {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.2rem 0.58rem;
+  border-radius: 9999px;
+}
+
+.web-spotlight-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
 }
 
 /* FAQ Accordion */
